@@ -5,7 +5,7 @@
 ![Visitas](https://komarev.com/ghpvc/?username=BrotherMoreno&style=for-the-badge&color=1C8C8C)
 ![Estado](https://img.shields.io/badge/status-construyendo-4ade80?style=for-the-badge&labelColor=0d1117)
 
-<img src="imgProfile/02-repos-header.svg" width="100%" alt="repos" />
+
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-brothermoreno-0d1117?style=for-the-badge&logo=linkedin&logoColor=0a66c2)](https://www.linkedin.com/in/brothermoreno)
@@ -15,8 +15,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrotherMoreno/BrotherMoreno/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BrotherMoreno/BrotherMoreno/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/BrotherMoreno/BrotherMoreno/output/pacman-contribution-graph.svg">
+  
+ 
 </picture>
 
 <img src="imgProfile/06-dock.svg" width="100%" alt="dock" />
