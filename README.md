@@ -7,20 +7,6 @@
 
 <img src="imgProfile/02-repos-header.svg" width="100%" alt="repos" />
 
-<a href="https://github.com/BrotherMoreno/APP-FLUJOS-MAXIMOS"><img src="imgProfile/03-repo-1.svg" width="49%" /></a>
-<a href="https://github.com/BrotherMoreno/AeroGraph."><img src="imgProfile/03-repo-2.svg" width="49%" /></a>
-<a href="https://github.com/BrotherMoreno/Hasse-Diagram-Create"><img src="imgProfile/03-repo-3.svg" width="49%" /></a>
-<a href="https://github.com/BrotherMoreno/Proyecto-Streaming"><img src="imgProfile/03-repo-4.svg" width="49%" /></a>
-<a href="https://broro-web-site.vercel.app"><img src="imgProfile/03-repo-5.svg" width="49%" /></a>
-
-<!-- Proyecto: APP-FLUJOS-MAXIMOS (gif) -->
-<p align="center">
-  <img src="imgProfile/flujos-gif.gif" width="30%" alt="gif" />
-</p>
-
-<img src="imgProfile/04-wip-stack.svg" width="100%" alt="en desarrollo y stack" />
-
-<img src="imgProfile/05-fortune.svg" width="100%" alt="fortune" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-brothermoreno-0d1117?style=for-the-badge&logo=linkedin&logoColor=0a66c2)](https://www.linkedin.com/in/brothermoreno)
 [![Instagram](https://img.shields.io/badge/Instagram-brothermorenop-0d1117?style=for-the-badge&logo=instagram&logoColor=e4405f)](https://www.instagram.com/brothermorenop/)
